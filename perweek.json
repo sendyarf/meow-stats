@@ -1,7 +1,7 @@
 {
   "league": "BRI Liga 1 Indonesia",
   "season": "2025/2026",
-  "generated_at": "2026-12-17T19:03:13.828111",
+  "generated_at": "2026-12-18T04:37:45.122031",
   "note": "Tie-breaker sesuai regulasi PT LIB: 1. Points, 2a. H2H Points, 2b. H2H GD, 2c. H2H GF (jika eligible), 3. Overall GD, 4. Overall GF, 5. Fair Play (kuning×1 + merah×3)",
   "total_matches": 23,
   "standings": {
@@ -52,22 +52,22 @@
         "rank": 3
       },
       {
-        "team": "Java United",
-        "played": 1,
-        "win": 1,
+        "team": "Persija Jakarta",
+        "played": 0,
+        "win": 0,
         "draw": 0,
         "loss": 0,
-        "gf": 1,
+        "gf": 0,
         "ga": 0,
-        "gd": 1,
-        "points": 3,
+        "gd": 0,
+        "points": 0,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
         "rank": 4
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "PSIM Yogyakarta",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -97,7 +97,7 @@
         "rank": 6
       },
       {
-        "team": "Persijap Jepara",
+        "team": "Persik Kediri",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -112,7 +112,7 @@
         "rank": 7
       },
       {
-        "team": "Persija Jakarta",
+        "team": "Dewa United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -142,7 +142,7 @@
         "rank": 9
       },
       {
-        "team": "PSM Makassar",
+        "team": "Isenmulang Kalteng",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -157,7 +157,7 @@
         "rank": 10
       },
       {
-        "team": "Persik Kediri",
+        "team": "Persijap Jepara",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -187,7 +187,7 @@
         "rank": 12
       },
       {
-        "team": "Dewa United",
+        "team": "Arema FC",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -202,7 +202,7 @@
         "rank": 13
       },
       {
-        "team": "Arema FC",
+        "team": "PSM Makassar",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -217,14 +217,14 @@
         "rank": 14
       },
       {
-        "team": "Persita",
-        "played": 1,
+        "team": "Java United",
+        "played": 0,
         "win": 0,
         "draw": 0,
-        "loss": 1,
-        "gf": 2,
-        "ga": 3,
-        "gd": -1,
+        "loss": 0,
+        "gf": 0,
+        "ga": 0,
+        "gd": 0,
         "points": 0,
         "yellows": 0,
         "reds": 0,
@@ -232,13 +232,13 @@
         "rank": 15
       },
       {
-        "team": "PSIM Yogyakarta",
+        "team": "Persita",
         "played": 1,
         "win": 0,
         "draw": 0,
         "loss": 1,
-        "gf": 0,
-        "ga": 1,
+        "gf": 2,
+        "ga": 3,
         "gd": -1,
         "points": 0,
         "yellows": 0,
@@ -279,22 +279,22 @@
     ],
     "Round 13": [
       {
-        "team": "Java United",
-        "played": 2,
-        "win": 2,
+        "team": "Dewa United",
+        "played": 1,
+        "win": 1,
         "draw": 0,
         "loss": 0,
-        "gf": 4,
+        "gf": 3,
         "ga": 0,
-        "gd": 4,
-        "points": 6,
+        "gd": 3,
+        "points": 3,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
         "rank": 1
       },
       {
-        "team": "Dewa United",
+        "team": "Java United",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -384,7 +384,7 @@
         "rank": 7
       },
       {
-        "team": "PSM Makassar",
+        "team": "PSIM Yogyakarta",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -399,6 +399,21 @@
         "rank": 8
       },
       {
+        "team": "PSM Makassar",
+        "played": 1,
+        "win": 1,
+        "draw": 0,
+        "loss": 0,
+        "gf": 2,
+        "ga": 1,
+        "gd": 1,
+        "points": 3,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 9
+      },
+      {
         "team": "Isenmulang Kalteng",
         "played": 1,
         "win": 1,
@@ -411,7 +426,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 9
+        "rank": 10
       },
       {
         "team": "PSS Sleman",
@@ -421,21 +436,6 @@
         "loss": 1,
         "gf": 4,
         "ga": 4,
-        "gd": 0,
-        "points": 3,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 10
-      },
-      {
-        "team": "PSIM Yogyakarta",
-        "played": 2,
-        "win": 1,
-        "draw": 0,
-        "loss": 1,
-        "gf": 2,
-        "ga": 2,
         "gd": 0,
         "points": 3,
         "yellows": 0,
@@ -581,11 +581,11 @@
         "rank": 2
       },
       {
-        "team": "Java United",
-        "played": 3,
+        "team": "PSIM Yogyakarta",
+        "played": 2,
         "win": 2,
         "draw": 0,
-        "loss": 1,
+        "loss": 0,
         "gf": 4,
         "ga": 1,
         "gd": 3,
@@ -611,21 +611,6 @@
         "rank": 4
       },
       {
-        "team": "PSIM Yogyakarta",
-        "played": 3,
-        "win": 2,
-        "draw": 0,
-        "loss": 1,
-        "gf": 4,
-        "ga": 2,
-        "gd": 2,
-        "points": 6,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 5
-      },
-      {
         "team": "PSM Makassar",
         "played": 2,
         "win": 2,
@@ -638,7 +623,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 6
+        "rank": 5
       },
       {
         "team": "Isenmulang Kalteng",
@@ -653,7 +638,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 7
+        "rank": 6
       },
       {
         "team": "Persita",
@@ -668,7 +653,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 8
+        "rank": 7
       },
       {
         "team": "FC Bhayangkara",
@@ -683,7 +668,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 9
+        "rank": 8
       },
       {
         "team": "Persik Kediri",
@@ -698,10 +683,25 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 10
+        "rank": 9
       },
       {
         "team": "Persija Jakarta",
+        "played": 2,
+        "win": 1,
+        "draw": 0,
+        "loss": 1,
+        "gf": 3,
+        "ga": 1,
+        "gd": 2,
+        "points": 3,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 10
+      },
+      {
+        "team": "Java United",
         "played": 2,
         "win": 1,
         "draw": 0,
@@ -776,11 +776,11 @@
         "rank": 15
       },
       {
-        "team": "Persijap Jepara",
-        "played": 2,
+        "team": "Persebaya",
+        "played": 3,
         "win": 0,
         "draw": 0,
-        "loss": 2,
+        "loss": 3,
         "gf": 1,
         "ga": 7,
         "gd": -6,
@@ -791,11 +791,11 @@
         "rank": 16
       },
       {
-        "team": "Persebaya",
-        "played": 3,
+        "team": "Persijap Jepara",
+        "played": 2,
         "win": 0,
         "draw": 0,
-        "loss": 3,
+        "loss": 2,
         "gf": 1,
         "ga": 7,
         "gd": -6,
@@ -824,14 +824,14 @@
     "Round 15": [
       {
         "team": "Dewa United",
-        "played": 2,
-        "win": 2,
+        "played": 3,
+        "win": 3,
         "draw": 0,
         "loss": 0,
-        "gf": 9,
-        "ga": 0,
-        "gd": 9,
-        "points": 6,
+        "gf": 11,
+        "ga": 1,
+        "gd": 10,
+        "points": 9,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
@@ -853,7 +853,7 @@
         "rank": 2
       },
       {
-        "team": "Java United",
+        "team": "Persija Jakarta",
         "played": 3,
         "win": 2,
         "draw": 0,
@@ -868,11 +868,11 @@
         "rank": 3
       },
       {
-        "team": "Persija Jakarta",
-        "played": 3,
+        "team": "PSIM Yogyakarta",
+        "played": 2,
         "win": 2,
         "draw": 0,
-        "loss": 1,
+        "loss": 0,
         "gf": 4,
         "ga": 1,
         "gd": 3,
@@ -898,36 +898,6 @@
         "rank": 5
       },
       {
-        "team": "PSIM Yogyakarta",
-        "played": 3,
-        "win": 2,
-        "draw": 0,
-        "loss": 1,
-        "gf": 4,
-        "ga": 2,
-        "gd": 2,
-        "points": 6,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 6
-      },
-      {
-        "team": "Isenmulang Kalteng",
-        "played": 2,
-        "win": 2,
-        "draw": 0,
-        "loss": 0,
-        "gf": 2,
-        "ga": 0,
-        "gd": 2,
-        "points": 6,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 7
-      },
-      {
         "team": "PSM Makassar",
         "played": 3,
         "win": 2,
@@ -940,7 +910,22 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 8
+        "rank": 6
+      },
+      {
+        "team": "Isenmulang Kalteng",
+        "played": 3,
+        "win": 2,
+        "draw": 0,
+        "loss": 1,
+        "gf": 3,
+        "ga": 2,
+        "gd": 1,
+        "points": 6,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 7
       },
       {
         "team": "Persita",
@@ -955,7 +940,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 9
+        "rank": 8
       },
       {
         "team": "FC Bhayangkara",
@@ -970,7 +955,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 10
+        "rank": 9
       },
       {
         "team": "Persik Kediri",
@@ -980,6 +965,21 @@
         "loss": 1,
         "gf": 5,
         "ga": 3,
+        "gd": 2,
+        "points": 3,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 10
+      },
+      {
+        "team": "Java United",
+        "played": 2,
+        "win": 1,
+        "draw": 0,
+        "loss": 1,
+        "gf": 3,
+        "ga": 1,
         "gd": 2,
         "points": 3,
         "yellows": 0,
@@ -1063,11 +1063,11 @@
         "rank": 16
       },
       {
-        "team": "Persijap Jepara",
-        "played": 2,
+        "team": "Persebaya",
+        "played": 3,
         "win": 0,
         "draw": 0,
-        "loss": 2,
+        "loss": 3,
         "gf": 1,
         "ga": 7,
         "gd": -6,
@@ -1078,11 +1078,11 @@
         "rank": 17
       },
       {
-        "team": "Persebaya",
-        "played": 3,
+        "team": "Persijap Jepara",
+        "played": 2,
         "win": 0,
         "draw": 0,
-        "loss": 3,
+        "loss": 2,
         "gf": 1,
         "ga": 7,
         "gd": -6,
