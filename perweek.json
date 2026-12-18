@@ -1,7 +1,7 @@
 {
   "league": "BRI Liga 1 Indonesia",
   "season": "2025/2026",
-  "generated_at": "2026-12-18T04:37:45.122031",
+  "generated_at": "2026-12-18T10:08:06.106935",
   "note": "Tie-breaker sesuai regulasi PT LIB: 1. Points, 2a. H2H Points, 2b. H2H GD, 2c. H2H GF (jika eligible), 3. Overall GD, 4. Overall GF, 5. Fair Play (kuning×1 + merah×3)",
   "total_matches": 23,
   "standings": {
@@ -52,7 +52,7 @@
         "rank": 3
       },
       {
-        "team": "Persija Jakarta",
+        "team": "Persik Kediri",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -67,7 +67,7 @@
         "rank": 4
       },
       {
-        "team": "PSIM Yogyakarta",
+        "team": "Persija Jakarta",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -82,7 +82,7 @@
         "rank": 5
       },
       {
-        "team": "Madura United",
+        "team": "PSIM Yogyakarta",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -97,7 +97,7 @@
         "rank": 6
       },
       {
-        "team": "Persik Kediri",
+        "team": "Persijap Jepara",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -127,7 +127,7 @@
         "rank": 8
       },
       {
-        "team": "FC Bhayangkara",
+        "team": "PSM Makassar",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -142,7 +142,7 @@
         "rank": 9
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "Arema FC",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -157,7 +157,7 @@
         "rank": 10
       },
       {
-        "team": "Persijap Jepara",
+        "team": "FC Bhayangkara",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -172,7 +172,7 @@
         "rank": 11
       },
       {
-        "team": "Bali United",
+        "team": "Isenmulang Kalteng",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -187,7 +187,7 @@
         "rank": 12
       },
       {
-        "team": "Arema FC",
+        "team": "Madura United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -202,7 +202,7 @@
         "rank": 13
       },
       {
-        "team": "PSM Makassar",
+        "team": "Java United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -217,7 +217,7 @@
         "rank": 14
       },
       {
-        "team": "Java United",
+        "team": "Bali United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -339,7 +339,7 @@
         "rank": 4
       },
       {
-        "team": "Madura United",
+        "team": "FC Bhayangkara",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -354,7 +354,7 @@
         "rank": 5
       },
       {
-        "team": "FC Bhayangkara",
+        "team": "Borneo",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -369,7 +369,7 @@
         "rank": 6
       },
       {
-        "team": "Borneo",
+        "team": "Madura United",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -746,7 +746,7 @@
         "rank": 13
       },
       {
-        "team": "Bali United",
+        "team": "Arema FC",
         "played": 2,
         "win": 0,
         "draw": 0,
@@ -761,7 +761,7 @@
         "rank": 14
       },
       {
-        "team": "Arema FC",
+        "team": "Bali United",
         "played": 2,
         "win": 0,
         "draw": 0,
@@ -776,11 +776,11 @@
         "rank": 15
       },
       {
-        "team": "Persebaya",
-        "played": 3,
+        "team": "Persijap Jepara",
+        "played": 2,
         "win": 0,
         "draw": 0,
-        "loss": 3,
+        "loss": 2,
         "gf": 1,
         "ga": 7,
         "gd": -6,
@@ -791,11 +791,11 @@
         "rank": 16
       },
       {
-        "team": "Persijap Jepara",
-        "played": 2,
+        "team": "Persebaya",
+        "played": 3,
         "win": 0,
         "draw": 0,
-        "loss": 2,
+        "loss": 3,
         "gf": 1,
         "ga": 7,
         "gd": -6,
@@ -1033,7 +1033,7 @@
         "rank": 14
       },
       {
-        "team": "Bali United",
+        "team": "Arema FC",
         "played": 2,
         "win": 0,
         "draw": 0,
@@ -1048,7 +1048,7 @@
         "rank": 15
       },
       {
-        "team": "Arema FC",
+        "team": "Bali United",
         "played": 2,
         "win": 0,
         "draw": 0,
@@ -1063,11 +1063,11 @@
         "rank": 16
       },
       {
-        "team": "Persebaya",
-        "played": 3,
+        "team": "Persijap Jepara",
+        "played": 2,
         "win": 0,
         "draw": 0,
-        "loss": 3,
+        "loss": 2,
         "gf": 1,
         "ga": 7,
         "gd": -6,
@@ -1078,11 +1078,11 @@
         "rank": 17
       },
       {
-        "team": "Persijap Jepara",
-        "played": 2,
+        "team": "Persebaya",
+        "played": 3,
         "win": 0,
         "draw": 0,
-        "loss": 2,
+        "loss": 3,
         "gf": 1,
         "ga": 7,
         "gd": -6,
