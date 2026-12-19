@@ -1,13 +1,13 @@
 {
   "league": "BRI Liga 1 Indonesia",
   "season": "2025/2026",
-  "generated_at": "2026-12-19T23:14:21.823079",
+  "generated_at": "2026-12-20T03:41:52.677334",
   "note": "Tie-breaker sesuai regulasi PT LIB: 1. Points, 2a. H2H Points, 2b. H2H GD, 2c. H2H GF (jika eligible), 3. Overall GD, 4. Overall GF, 5. Fair Play (kuning×1 + merah×3)",
   "total_matches": 24,
   "standings": {
     "Round 13": [
       {
-        "team": "Java United",
+        "team": "Persita",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -22,7 +22,7 @@
         "rank": 1
       },
       {
-        "team": "Dewa United",
+        "team": "Java United",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -37,7 +37,7 @@
         "rank": 2
       },
       {
-        "team": "Persita",
+        "team": "Dewa United",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -127,7 +127,7 @@
         "rank": 8
       },
       {
-        "team": "Borneo",
+        "team": "Persib Bandung",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -142,7 +142,7 @@
         "rank": 9
       },
       {
-        "team": "Persib Bandung",
+        "team": "Borneo",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -157,7 +157,7 @@
         "rank": 10
       },
       {
-        "team": "Persik Kediri",
+        "team": "PSS Sleman",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -172,7 +172,7 @@
         "rank": 11
       },
       {
-        "team": "PSS Sleman",
+        "team": "Persik Kediri",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -202,7 +202,7 @@
         "rank": 13
       },
       {
-        "team": "Bali United",
+        "team": "Garudayaksa",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -217,7 +217,7 @@
         "rank": 14
       },
       {
-        "team": "Garudayaksa",
+        "team": "Bali United",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -232,7 +232,7 @@
         "rank": 15
       },
       {
-        "team": "Persebaya",
+        "team": "Persijap Jepara",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -262,7 +262,7 @@
         "rank": 17
       },
       {
-        "team": "Persijap Jepara",
+        "team": "Persebaya",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -489,7 +489,7 @@
         "rank": 14
       },
       {
-        "team": "Bali United",
+        "team": "Arema FC",
         "played": 2,
         "win": 0,
         "draw": 0,
@@ -504,7 +504,7 @@
         "rank": 15
       },
       {
-        "team": "Arema FC",
+        "team": "Bali United",
         "played": 2,
         "win": 0,
         "draw": 0,
@@ -776,11 +776,11 @@
         "rank": 15
       },
       {
-        "team": "Persebaya",
-        "played": 3,
+        "team": "Arema FC",
+        "played": 2,
         "win": 0,
         "draw": 0,
-        "loss": 3,
+        "loss": 2,
         "gf": 0,
         "ga": 5,
         "gd": -5,
@@ -791,11 +791,11 @@
         "rank": 16
       },
       {
-        "team": "Arema FC",
-        "played": 2,
+        "team": "Persebaya",
+        "played": 3,
         "win": 0,
         "draw": 0,
-        "loss": 2,
+        "loss": 3,
         "gf": 0,
         "ga": 5,
         "gd": -5,
