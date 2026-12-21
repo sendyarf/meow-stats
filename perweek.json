@@ -1,13 +1,13 @@
 {
   "league": "BRI Liga 1 Indonesia",
   "season": "2025/2026",
-  "generated_at": "2026-12-21T20:47:12.008603",
+  "generated_at": "2026-12-22T06:54:58.357890",
   "note": "Tie-breaker sesuai regulasi PT LIB: 1. Points, 2a. H2H Points, 2b. H2H GD, 2c. H2H GF (jika eligible), 3. Overall GD, 4. Overall GF, 5. Fair Play (kuning×1 + merah×3)",
   "total_matches": 23,
   "standings": {
     "Round 13": [
       {
-        "team": "Persita",
+        "team": "Java United",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -22,7 +22,7 @@
         "rank": 1
       },
       {
-        "team": "Java United",
+        "team": "Persita",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -67,7 +67,7 @@
         "rank": 4
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "Madura United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -82,7 +82,7 @@
         "rank": 5
       },
       {
-        "team": "PSM Makassar",
+        "team": "PSS Sleman",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -97,7 +97,7 @@
         "rank": 6
       },
       {
-        "team": "Persija Jakarta",
+        "team": "Persik Kediri",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -112,7 +112,7 @@
         "rank": 7
       },
       {
-        "team": "PSS Sleman",
+        "team": "Borneo",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -127,7 +127,7 @@
         "rank": 8
       },
       {
-        "team": "Persik Kediri",
+        "team": "PSIM Yogyakarta",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -142,7 +142,7 @@
         "rank": 9
       },
       {
-        "team": "Madura United",
+        "team": "Persija Jakarta",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -157,7 +157,7 @@
         "rank": 10
       },
       {
-        "team": "Borneo",
+        "team": "PSM Makassar",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -172,7 +172,7 @@
         "rank": 11
       },
       {
-        "team": "PSIM Yogyakarta",
+        "team": "Bali United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -187,7 +187,7 @@
         "rank": 12
       },
       {
-        "team": "Bali United",
+        "team": "Persib Bandung",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -202,7 +202,7 @@
         "rank": 13
       },
       {
-        "team": "Persib Bandung",
+        "team": "Isenmulang Kalteng",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -232,7 +232,7 @@
         "rank": 15
       },
       {
-        "team": "Persebaya",
+        "team": "Persijap Jepara",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -247,7 +247,7 @@
         "rank": 16
       },
       {
-        "team": "Persijap Jepara",
+        "team": "Arema FC",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -262,7 +262,7 @@
         "rank": 17
       },
       {
-        "team": "Arema FC",
+        "team": "Persebaya",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -399,7 +399,7 @@
         "rank": 8
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "Borneo",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -429,7 +429,7 @@
         "rank": 10
       },
       {
-        "team": "Borneo",
+        "team": "Isenmulang Kalteng",
         "played": 1,
         "win": 1,
         "draw": 0,
