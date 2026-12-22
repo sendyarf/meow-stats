@@ -1,7 +1,7 @@
 {
   "league": "BRI Liga 1 Indonesia",
   "season": "2025/2026",
-  "generated_at": "2026-12-22T11:49:17.315545",
+  "generated_at": "2026-12-22T20:09:49.492171",
   "note": "Tie-breaker sesuai regulasi PT LIB: 1. Points, 2a. H2H Points, 2b. H2H GD, 2c. H2H GF (jika eligible), 3. Overall GD, 4. Overall GF, 5. Fair Play (kuning×1 + merah×3)",
   "total_matches": 23,
   "standings": {
@@ -22,52 +22,52 @@
         "rank": 1
       },
       {
-        "team": "Java United",
-        "played": 1,
-        "win": 1,
+        "team": "Dewa United",
+        "played": 0,
+        "win": 0,
         "draw": 0,
         "loss": 0,
-        "gf": 3,
+        "gf": 0,
         "ga": 0,
-        "gd": 3,
-        "points": 3,
+        "gd": 0,
+        "points": 0,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
         "rank": 2
       },
       {
-        "team": "Dewa United",
-        "played": 1,
-        "win": 1,
+        "team": "Garudayaksa",
+        "played": 0,
+        "win": 0,
         "draw": 0,
         "loss": 0,
-        "gf": 3,
+        "gf": 0,
         "ga": 0,
-        "gd": 3,
-        "points": 3,
+        "gd": 0,
+        "points": 0,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
         "rank": 3
       },
       {
-        "team": "FC Bhayangkara",
-        "played": 1,
-        "win": 1,
+        "team": "Borneo",
+        "played": 0,
+        "win": 0,
         "draw": 0,
         "loss": 0,
-        "gf": 2,
+        "gf": 0,
         "ga": 0,
-        "gd": 2,
-        "points": 3,
+        "gd": 0,
+        "points": 0,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
         "rank": 4
       },
       {
-        "team": "PSS Sleman",
+        "team": "Arema FC",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -82,7 +82,7 @@
         "rank": 5
       },
       {
-        "team": "Persija Jakarta",
+        "team": "Persib Bandung",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -112,7 +112,7 @@
         "rank": 7
       },
       {
-        "team": "Bali United",
+        "team": "Madura United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -127,7 +127,7 @@
         "rank": 8
       },
       {
-        "team": "Borneo",
+        "team": "PSM Makassar",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -142,7 +142,7 @@
         "rank": 9
       },
       {
-        "team": "Persib Bandung",
+        "team": "PSIM Yogyakarta",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -157,7 +157,7 @@
         "rank": 10
       },
       {
-        "team": "PSM Makassar",
+        "team": "Bali United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -172,7 +172,7 @@
         "rank": 11
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "Persija Jakarta",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -187,7 +187,7 @@
         "rank": 12
       },
       {
-        "team": "PSIM Yogyakarta",
+        "team": "Persebaya",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -202,7 +202,7 @@
         "rank": 13
       },
       {
-        "team": "Madura United",
+        "team": "Java United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -217,14 +217,14 @@
         "rank": 14
       },
       {
-        "team": "Garudayaksa",
-        "played": 1,
+        "team": "Isenmulang Kalteng",
+        "played": 0,
         "win": 0,
         "draw": 0,
-        "loss": 1,
+        "loss": 0,
         "gf": 0,
-        "ga": 2,
-        "gd": -2,
+        "ga": 0,
+        "gd": 0,
         "points": 0,
         "yellows": 0,
         "reds": 0,
@@ -232,14 +232,14 @@
         "rank": 15
       },
       {
-        "team": "Persebaya",
-        "played": 1,
+        "team": "PSS Sleman",
+        "played": 0,
         "win": 0,
         "draw": 0,
-        "loss": 1,
+        "loss": 0,
         "gf": 0,
-        "ga": 3,
-        "gd": -3,
+        "ga": 0,
+        "gd": 0,
         "points": 0,
         "yellows": 0,
         "reds": 0,
@@ -247,14 +247,14 @@
         "rank": 16
       },
       {
-        "team": "Arema FC",
-        "played": 1,
+        "team": "FC Bhayangkara",
+        "played": 0,
         "win": 0,
         "draw": 0,
-        "loss": 1,
+        "loss": 0,
         "gf": 0,
-        "ga": 3,
-        "gd": -3,
+        "ga": 0,
+        "gd": 0,
         "points": 0,
         "yellows": 0,
         "reds": 0,
@@ -279,21 +279,6 @@
     ],
     "Round 14": [
       {
-        "team": "Dewa United",
-        "played": 2,
-        "win": 2,
-        "draw": 0,
-        "loss": 0,
-        "gf": 9,
-        "ga": 0,
-        "gd": 9,
-        "points": 6,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 1
-      },
-      {
         "team": "Persita",
         "played": 2,
         "win": 1,
@@ -306,22 +291,22 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 2
+        "rank": 1
       },
       {
-        "team": "FC Bhayangkara",
-        "played": 2,
+        "team": "Dewa United",
+        "played": 1,
         "win": 1,
-        "draw": 1,
+        "draw": 0,
         "loss": 0,
-        "gf": 3,
-        "ga": 1,
-        "gd": 2,
-        "points": 4,
+        "gf": 6,
+        "ga": 0,
+        "gd": 6,
+        "points": 3,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 3
+        "rank": 2
       },
       {
         "team": "Persik Kediri",
@@ -336,7 +321,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 4
+        "rank": 3
       },
       {
         "team": "Persija Jakarta",
@@ -351,7 +336,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 5
+        "rank": 4
       },
       {
         "team": "Persib Bandung",
@@ -366,22 +351,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 6
-      },
-      {
-        "team": "Java United",
-        "played": 2,
-        "win": 1,
-        "draw": 0,
-        "loss": 1,
-        "gf": 3,
-        "ga": 1,
-        "gd": 2,
-        "points": 3,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 7
+        "rank": 5
       },
       {
         "team": "PSIM Yogyakarta",
@@ -396,7 +366,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 8
+        "rank": 6
       },
       {
         "team": "Borneo",
@@ -411,7 +381,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 9
+        "rank": 7
       },
       {
         "team": "PSM Makassar",
@@ -426,7 +396,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 10
+        "rank": 8
       },
       {
         "team": "Isenmulang Kalteng",
@@ -441,7 +411,22 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 11
+        "rank": 9
+      },
+      {
+        "team": "FC Bhayangkara",
+        "played": 1,
+        "win": 0,
+        "draw": 1,
+        "loss": 0,
+        "gf": 1,
+        "ga": 1,
+        "gd": 0,
+        "points": 1,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 10
       },
       {
         "team": "Madura United",
@@ -456,7 +441,37 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
+        "rank": 11
+      },
+      {
+        "team": "Persebaya",
+        "played": 1,
+        "win": 0,
+        "draw": 0,
+        "loss": 1,
+        "gf": 0,
+        "ga": 1,
+        "gd": -1,
+        "points": 0,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
         "rank": 12
+      },
+      {
+        "team": "Java United",
+        "played": 1,
+        "win": 0,
+        "draw": 0,
+        "loss": 1,
+        "gf": 0,
+        "ga": 1,
+        "gd": -1,
+        "points": 0,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 13
       },
       {
         "team": "PSS Sleman",
@@ -471,7 +486,22 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 13
+        "rank": 14
+      },
+      {
+        "team": "Arema FC",
+        "played": 1,
+        "win": 0,
+        "draw": 0,
+        "loss": 1,
+        "gf": 0,
+        "ga": 2,
+        "gd": -2,
+        "points": 0,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 15
       },
       {
         "team": "Bali United",
@@ -482,36 +512,6 @@
         "gf": 0,
         "ga": 3,
         "gd": -3,
-        "points": 0,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 14
-      },
-      {
-        "team": "Persebaya",
-        "played": 2,
-        "win": 0,
-        "draw": 0,
-        "loss": 2,
-        "gf": 0,
-        "ga": 4,
-        "gd": -4,
-        "points": 0,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 15
-      },
-      {
-        "team": "Arema FC",
-        "played": 2,
-        "win": 0,
-        "draw": 0,
-        "loss": 2,
-        "gf": 0,
-        "ga": 5,
-        "gd": -5,
         "points": 0,
         "yellows": 0,
         "reds": 0,
@@ -535,13 +535,13 @@
       },
       {
         "team": "Garudayaksa",
-        "played": 2,
+        "played": 1,
         "win": 0,
         "draw": 0,
-        "loss": 2,
+        "loss": 1,
         "gf": 0,
-        "ga": 8,
-        "gd": -8,
+        "ga": 6,
+        "gd": -6,
         "points": 0,
         "yellows": 0,
         "reds": 0,
@@ -550,21 +550,6 @@
       }
     ],
     "Round 15": [
-      {
-        "team": "Dewa United",
-        "played": 3,
-        "win": 3,
-        "draw": 0,
-        "loss": 0,
-        "gf": 11,
-        "ga": 1,
-        "gd": 10,
-        "points": 9,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 1
-      },
       {
         "team": "Persita",
         "played": 3,
@@ -578,22 +563,22 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 2
+        "rank": 1
       },
       {
-        "team": "FC Bhayangkara",
-        "played": 3,
+        "team": "Dewa United",
+        "played": 2,
         "win": 2,
-        "draw": 1,
+        "draw": 0,
         "loss": 0,
-        "gf": 4,
+        "gf": 8,
         "ga": 1,
-        "gd": 3,
-        "points": 7,
+        "gd": 7,
+        "points": 6,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 3
+        "rank": 2
       },
       {
         "team": "Persib Bandung",
@@ -608,7 +593,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 4
+        "rank": 3
       },
       {
         "team": "Persik Kediri",
@@ -623,7 +608,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 5
+        "rank": 4
       },
       {
         "team": "Persija Jakarta",
@@ -638,22 +623,22 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 6
+        "rank": 5
       },
       {
-        "team": "Java United",
-        "played": 3,
+        "team": "FC Bhayangkara",
+        "played": 2,
         "win": 1,
-        "draw": 0,
-        "loss": 2,
-        "gf": 4,
-        "ga": 3,
+        "draw": 1,
+        "loss": 0,
+        "gf": 2,
+        "ga": 1,
         "gd": 1,
-        "points": 3,
+        "points": 4,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 7
+        "rank": 6
       },
       {
         "team": "PSIM Yogyakarta",
@@ -668,7 +653,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 8
+        "rank": 7
       },
       {
         "team": "PSM Makassar",
@@ -683,7 +668,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 9
+        "rank": 8
       },
       {
         "team": "Isenmulang Kalteng",
@@ -698,7 +683,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 10
+        "rank": 9
       },
       {
         "team": "Borneo",
@@ -713,7 +698,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 11
+        "rank": 10
       },
       {
         "team": "PSS Sleman",
@@ -728,7 +713,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 12
+        "rank": 11
       },
       {
         "team": "Bali United",
@@ -743,18 +728,33 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 13
+        "rank": 12
       },
       {
         "team": "Garudayaksa",
-        "played": 3,
+        "played": 2,
         "win": 1,
         "draw": 0,
-        "loss": 2,
+        "loss": 1,
         "gf": 3,
-        "ga": 10,
-        "gd": -7,
+        "ga": 8,
+        "gd": -5,
         "points": 3,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 13
+      },
+      {
+        "team": "Java United",
+        "played": 2,
+        "win": 0,
+        "draw": 0,
+        "loss": 2,
+        "gf": 1,
+        "ga": 3,
+        "gd": -2,
+        "points": 0,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
@@ -777,18 +777,33 @@
       },
       {
         "team": "Persebaya",
-        "played": 3,
+        "played": 2,
         "win": 0,
         "draw": 0,
-        "loss": 3,
+        "loss": 2,
         "gf": 0,
-        "ga": 5,
-        "gd": -5,
+        "ga": 2,
+        "gd": -2,
         "points": 0,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
         "rank": 16
+      },
+      {
+        "team": "Arema FC",
+        "played": 2,
+        "win": 0,
+        "draw": 0,
+        "loss": 2,
+        "gf": 3,
+        "ga": 8,
+        "gd": -5,
+        "points": 0,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 17
       },
       {
         "team": "Persijap Jepara",
@@ -803,21 +818,6 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 17
-      },
-      {
-        "team": "Arema FC",
-        "played": 3,
-        "win": 0,
-        "draw": 0,
-        "loss": 3,
-        "gf": 3,
-        "ga": 11,
-        "gd": -8,
-        "points": 0,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
         "rank": 18
       }
     ],
@@ -825,13 +825,13 @@
       {
         "team": "Dewa United",
         "played": 3,
-        "win": 3,
-        "draw": 0,
+        "win": 2,
+        "draw": 1,
         "loss": 0,
-        "gf": 11,
-        "ga": 1,
-        "gd": 10,
-        "points": 9,
+        "gf": 9,
+        "ga": 2,
+        "gd": 7,
+        "points": 7,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
@@ -853,21 +853,6 @@
         "rank": 2
       },
       {
-        "team": "FC Bhayangkara",
-        "played": 3,
-        "win": 2,
-        "draw": 1,
-        "loss": 0,
-        "gf": 4,
-        "ga": 1,
-        "gd": 3,
-        "points": 7,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 3
-      },
-      {
         "team": "Persib Bandung",
         "played": 2,
         "win": 2,
@@ -880,7 +865,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 4
+        "rank": 3
       },
       {
         "team": "Persik Kediri",
@@ -895,7 +880,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 5
+        "rank": 4
       },
       {
         "team": "Persija Jakarta",
@@ -910,7 +895,37 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
+        "rank": 5
+      },
+      {
+        "team": "PSIM Yogyakarta",
+        "played": 3,
+        "win": 2,
+        "draw": 0,
+        "loss": 1,
+        "gf": 7,
+        "ga": 4,
+        "gd": 3,
+        "points": 6,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
         "rank": 6
+      },
+      {
+        "team": "FC Bhayangkara",
+        "played": 2,
+        "win": 1,
+        "draw": 1,
+        "loss": 0,
+        "gf": 2,
+        "ga": 1,
+        "gd": 1,
+        "points": 4,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 7
       },
       {
         "team": "PSM Makassar",
@@ -925,7 +940,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 7
+        "rank": 8
       },
       {
         "team": "Isenmulang Kalteng",
@@ -940,37 +955,37 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 8
-      },
-      {
-        "team": "Java United",
-        "played": 3,
-        "win": 1,
-        "draw": 0,
-        "loss": 2,
-        "gf": 4,
-        "ga": 3,
-        "gd": 1,
-        "points": 3,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
         "rank": 9
       },
       {
-        "team": "PSIM Yogyakarta",
-        "played": 2,
+        "team": "PSS Sleman",
+        "played": 3,
         "win": 1,
-        "draw": 0,
+        "draw": 1,
         "loss": 1,
-        "gf": 4,
-        "ga": 3,
-        "gd": 1,
-        "points": 3,
+        "gf": 7,
+        "ga": 8,
+        "gd": -1,
+        "points": 4,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
         "rank": 10
+      },
+      {
+        "team": "Bali United",
+        "played": 3,
+        "win": 1,
+        "draw": 1,
+        "loss": 1,
+        "gf": 4,
+        "ga": 6,
+        "gd": -2,
+        "points": 4,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 11
       },
       {
         "team": "Borneo",
@@ -985,37 +1000,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 11
-      },
-      {
-        "team": "PSS Sleman",
-        "played": 2,
-        "win": 1,
-        "draw": 0,
-        "loss": 1,
-        "gf": 4,
-        "ga": 5,
-        "gd": -1,
-        "points": 3,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
         "rank": 12
-      },
-      {
-        "team": "Bali United",
-        "played": 2,
-        "win": 1,
-        "draw": 0,
-        "loss": 1,
-        "gf": 3,
-        "ga": 5,
-        "gd": -2,
-        "points": 3,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 13
       },
       {
         "team": "Garudayaksa",
@@ -1023,10 +1008,25 @@
         "win": 1,
         "draw": 0,
         "loss": 2,
-        "gf": 3,
-        "ga": 10,
+        "gf": 4,
+        "ga": 11,
         "gd": -7,
         "points": 3,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 13
+      },
+      {
+        "team": "Java United",
+        "played": 3,
+        "win": 0,
+        "draw": 1,
+        "loss": 2,
+        "gf": 4,
+        "ga": 6,
+        "gd": -2,
+        "points": 1,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
@@ -1049,18 +1049,33 @@
       },
       {
         "team": "Persebaya",
-        "played": 3,
+        "played": 2,
         "win": 0,
         "draw": 0,
-        "loss": 3,
+        "loss": 2,
         "gf": 0,
-        "ga": 5,
-        "gd": -5,
+        "ga": 2,
+        "gd": -2,
         "points": 0,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
         "rank": 16
+      },
+      {
+        "team": "Arema FC",
+        "played": 2,
+        "win": 0,
+        "draw": 0,
+        "loss": 2,
+        "gf": 3,
+        "ga": 8,
+        "gd": -5,
+        "points": 0,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 17
       },
       {
         "team": "Persijap Jepara",
@@ -1071,21 +1086,6 @@
         "gf": 2,
         "ga": 9,
         "gd": -7,
-        "points": 0,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 17
-      },
-      {
-        "team": "Arema FC",
-        "played": 3,
-        "win": 0,
-        "draw": 0,
-        "loss": 3,
-        "gf": 3,
-        "ga": 11,
-        "gd": -8,
         "points": 0,
         "yellows": 0,
         "reds": 0,
