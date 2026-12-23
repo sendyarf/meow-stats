@@ -1,7 +1,7 @@
 {
   "league": "BRI Liga 1 Indonesia",
   "season": "2025/2026",
-  "generated_at": "2026-12-23T10:58:36.195940",
+  "generated_at": "2026-12-23T19:52:02.686375",
   "note": "Tie-breaker sesuai regulasi PT LIB: 1. Points, 2a. H2H Points, 2b. H2H GD, 2c. H2H GF (jika eligible), 3. Overall GD, 4. Overall GF, 5. Fair Play (kuning×1 + merah×3)",
   "total_matches": 24,
   "standings": {
@@ -112,15 +112,15 @@
         "rank": 7
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "FC Bhayangkara",
         "played": 1,
-        "win": 1,
-        "draw": 0,
+        "win": 0,
+        "draw": 1,
         "loss": 0,
         "gf": 1,
-        "ga": 0,
-        "gd": 1,
-        "points": 3,
+        "ga": 1,
+        "gd": 0,
+        "points": 1,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
@@ -142,29 +142,29 @@
         "rank": 9
       },
       {
-        "team": "FC Bhayangkara",
-        "played": 1,
+        "team": "Madura United",
+        "played": 0,
         "win": 0,
-        "draw": 1,
+        "draw": 0,
         "loss": 0,
-        "gf": 1,
-        "ga": 1,
+        "gf": 0,
+        "ga": 0,
         "gd": 0,
-        "points": 1,
+        "points": 0,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
         "rank": 10
       },
       {
-        "team": "Persebaya",
-        "played": 1,
+        "team": "Isenmulang Kalteng",
+        "played": 0,
         "win": 0,
         "draw": 0,
-        "loss": 1,
+        "loss": 0,
         "gf": 0,
-        "ga": 1,
-        "gd": -1,
+        "ga": 0,
+        "gd": 0,
         "points": 0,
         "yellows": 0,
         "reds": 0,
@@ -172,7 +172,7 @@
         "rank": 11
       },
       {
-        "team": "Madura United",
+        "team": "Persebaya",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -339,7 +339,7 @@
         "rank": 4
       },
       {
-        "team": "Persita",
+        "team": "FC Bhayangkara",
         "played": 2,
         "win": 1,
         "draw": 1,
@@ -354,7 +354,7 @@
         "rank": 5
       },
       {
-        "team": "FC Bhayangkara",
+        "team": "Persita",
         "played": 2,
         "win": 1,
         "draw": 1,
@@ -399,21 +399,6 @@
         "rank": 8
       },
       {
-        "team": "Isenmulang Kalteng",
-        "played": 2,
-        "win": 1,
-        "draw": 0,
-        "loss": 1,
-        "gf": 2,
-        "ga": 2,
-        "gd": 0,
-        "points": 3,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 9
-      },
-      {
         "team": "Borneo",
         "played": 2,
         "win": 1,
@@ -426,7 +411,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 10
+        "rank": 9
       },
       {
         "team": "PSS Sleman",
@@ -441,7 +426,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 11
+        "rank": 10
       },
       {
         "team": "Bali United",
@@ -456,7 +441,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 12
+        "rank": 11
       },
       {
         "team": "Garudayaksa",
@@ -471,7 +456,37 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
+        "rank": 12
+      },
+      {
+        "team": "Isenmulang Kalteng",
+        "played": 1,
+        "win": 0,
+        "draw": 0,
+        "loss": 1,
+        "gf": 1,
+        "ga": 2,
+        "gd": -1,
+        "points": 0,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
         "rank": 13
+      },
+      {
+        "team": "Madura United",
+        "played": 1,
+        "win": 0,
+        "draw": 0,
+        "loss": 1,
+        "gf": 0,
+        "ga": 1,
+        "gd": -1,
+        "points": 0,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 14
       },
       {
         "team": "Java United",
@@ -486,25 +501,10 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 14
-      },
-      {
-        "team": "Persebaya",
-        "played": 2,
-        "win": 0,
-        "draw": 0,
-        "loss": 2,
-        "gf": 0,
-        "ga": 2,
-        "gd": -2,
-        "points": 0,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
         "rank": 15
       },
       {
-        "team": "Madura United",
+        "team": "Persebaya",
         "played": 2,
         "win": 0,
         "draw": 0,
@@ -627,14 +627,14 @@
       },
       {
         "team": "Persita",
-        "played": 2,
+        "played": 3,
         "win": 1,
-        "draw": 1,
+        "draw": 2,
         "loss": 0,
-        "gf": 2,
-        "ga": 1,
+        "gf": 3,
+        "ga": 2,
         "gd": 1,
-        "points": 4,
+        "points": 5,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
@@ -671,21 +671,6 @@
         "rank": 8
       },
       {
-        "team": "Isenmulang Kalteng",
-        "played": 3,
-        "win": 1,
-        "draw": 1,
-        "loss": 1,
-        "gf": 4,
-        "ga": 4,
-        "gd": 0,
-        "points": 4,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 9
-      },
-      {
         "team": "PSS Sleman",
         "played": 3,
         "win": 1,
@@ -698,7 +683,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 10
+        "rank": 9
       },
       {
         "team": "Bali United",
@@ -713,7 +698,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 11
+        "rank": 10
       },
       {
         "team": "Borneo",
@@ -728,7 +713,7 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
-        "rank": 12
+        "rank": 11
       },
       {
         "team": "Garudayaksa",
@@ -743,7 +728,37 @@
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
+        "rank": 12
+      },
+      {
+        "team": "Isenmulang Kalteng",
+        "played": 2,
+        "win": 0,
+        "draw": 1,
+        "loss": 1,
+        "gf": 3,
+        "ga": 4,
+        "gd": -1,
+        "points": 1,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
         "rank": 13
+      },
+      {
+        "team": "Madura United",
+        "played": 2,
+        "win": 0,
+        "draw": 1,
+        "loss": 1,
+        "gf": 1,
+        "ga": 2,
+        "gd": -1,
+        "points": 1,
+        "yellows": 0,
+        "reds": 0,
+        "fair_play": 0,
+        "rank": 14
       },
       {
         "team": "Java United",
@@ -755,21 +770,6 @@
         "ga": 6,
         "gd": -2,
         "points": 1,
-        "yellows": 0,
-        "reds": 0,
-        "fair_play": 0,
-        "rank": 14
-      },
-      {
-        "team": "Madura United",
-        "played": 2,
-        "win": 0,
-        "draw": 0,
-        "loss": 2,
-        "gf": 0,
-        "ga": 2,
-        "gd": -2,
-        "points": 0,
         "yellows": 0,
         "reds": 0,
         "fair_play": 0,
