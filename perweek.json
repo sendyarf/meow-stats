@@ -1,7 +1,7 @@
 {
   "league": "BRI Liga 1 Indonesia",
   "season": "2025/2026",
-  "generated_at": "2026-12-24T19:56:28.190200",
+  "generated_at": "2026-12-25T05:19:27.812937",
   "note": "Tie-breaker sesuai regulasi PT LIB: 1. Points, 2a. H2H Points, 2b. H2H GD, 2c. H2H GF (jika eligible), 3. Overall GD, 4. Overall GF, 5. Fair Play (kuning×1 + merah×3)",
   "total_matches": 24,
   "standings": {
@@ -127,7 +127,7 @@
         "rank": 8
       },
       {
-        "team": "PSM Makassar",
+        "team": "Java United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -157,7 +157,7 @@
         "rank": 10
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "PSM Makassar",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -172,7 +172,7 @@
         "rank": 11
       },
       {
-        "team": "Java United",
+        "team": "Persija Jakarta",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -187,7 +187,7 @@
         "rank": 12
       },
       {
-        "team": "Persija Jakarta",
+        "team": "Isenmulang Kalteng",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -459,7 +459,7 @@
         "rank": 12
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "Java United",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -474,7 +474,7 @@
         "rank": 13
       },
       {
-        "team": "Java United",
+        "team": "Isenmulang Kalteng",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -596,11 +596,11 @@
         "rank": 3
       },
       {
-        "team": "Borneo",
-        "played": 3,
+        "team": "Persija Jakarta",
+        "played": 2,
         "win": 2,
         "draw": 0,
-        "loss": 1,
+        "loss": 0,
         "gf": 5,
         "ga": 1,
         "gd": 4,
@@ -611,11 +611,11 @@
         "rank": 4
       },
       {
-        "team": "Persija Jakarta",
-        "played": 2,
+        "team": "Borneo",
+        "played": 3,
         "win": 2,
         "draw": 0,
-        "loss": 0,
+        "loss": 1,
         "gf": 5,
         "ga": 1,
         "gd": 4,
@@ -716,7 +716,7 @@
         "rank": 11
       },
       {
-        "team": "PSM Makassar",
+        "team": "Java United",
         "played": 2,
         "win": 0,
         "draw": 1,
@@ -731,7 +731,7 @@
         "rank": 12
       },
       {
-        "team": "Java United",
+        "team": "PSM Makassar",
         "played": 2,
         "win": 0,
         "draw": 1,
