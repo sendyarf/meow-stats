@@ -1,7 +1,7 @@
 {
   "league": "BRI Liga 1 Indonesia",
   "season": "2025/2026",
-  "generated_at": "2026-12-25T19:48:56.361300",
+  "generated_at": "2026-12-26T05:17:25.461048",
   "note": "Tie-breaker sesuai regulasi PT LIB: 1. Points, 2a. H2H Points, 2b. H2H GD, 2c. H2H GF (jika eligible), 3. Overall GD, 4. Overall GF, 5. Fair Play (kuning×1 + merah×3)",
   "total_matches": 24,
   "standings": {
@@ -82,7 +82,7 @@
         "rank": 5
       },
       {
-        "team": "Persita",
+        "team": "FC Bhayangkara",
         "played": 1,
         "win": 0,
         "draw": 1,
@@ -97,7 +97,7 @@
         "rank": 6
       },
       {
-        "team": "FC Bhayangkara",
+        "team": "Persita",
         "played": 1,
         "win": 0,
         "draw": 1,
@@ -112,7 +112,7 @@
         "rank": 7
       },
       {
-        "team": "Java United",
+        "team": "Madura United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -127,7 +127,7 @@
         "rank": 8
       },
       {
-        "team": "PSM Makassar",
+        "team": "Persija Jakarta",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -142,7 +142,7 @@
         "rank": 9
       },
       {
-        "team": "Madura United",
+        "team": "Isenmulang Kalteng",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -157,7 +157,7 @@
         "rank": 10
       },
       {
-        "team": "Persija Jakarta",
+        "team": "Java United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -172,7 +172,7 @@
         "rank": 11
       },
       {
-        "team": "Bali United",
+        "team": "PSM Makassar",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -187,7 +187,7 @@
         "rank": 12
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "Bali United",
         "played": 0,
         "win": 0,
         "draw": 0,
@@ -324,7 +324,7 @@
         "rank": 3
       },
       {
-        "team": "Persita",
+        "team": "FC Bhayangkara",
         "played": 2,
         "win": 1,
         "draw": 1,
@@ -339,7 +339,7 @@
         "rank": 4
       },
       {
-        "team": "FC Bhayangkara",
+        "team": "Persita",
         "played": 2,
         "win": 1,
         "draw": 1,
@@ -459,7 +459,7 @@
         "rank": 12
       },
       {
-        "team": "Java United",
+        "team": "Isenmulang Kalteng",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -474,7 +474,7 @@
         "rank": 13
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "Java United",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -596,11 +596,11 @@
         "rank": 3
       },
       {
-        "team": "Borneo",
-        "played": 3,
+        "team": "Persija Jakarta",
+        "played": 2,
         "win": 2,
         "draw": 0,
-        "loss": 1,
+        "loss": 0,
         "gf": 5,
         "ga": 1,
         "gd": 4,
@@ -611,11 +611,11 @@
         "rank": 4
       },
       {
-        "team": "Persija Jakarta",
-        "played": 2,
+        "team": "Borneo",
+        "played": 3,
         "win": 2,
         "draw": 0,
-        "loss": 0,
+        "loss": 1,
         "gf": 5,
         "ga": 1,
         "gd": 4,
