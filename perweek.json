@@ -1,7 +1,7 @@
 {
   "league": "BRI Liga 1 Indonesia",
   "season": "2025/2026",
-  "generated_at": "2026-12-27T04:12:46.626722",
+  "generated_at": "2026-12-27T10:21:18.968309",
   "note": "Tie-breaker sesuai regulasi PT LIB: 1. Points, 2a. H2H Points, 2b. H2H GD, 2c. H2H GF (jika eligible), 3. Overall GD, 4. Overall GF, 5. Fair Play (kuning×1 + merah×3)",
   "total_matches": 23,
   "standings": {
@@ -22,7 +22,7 @@
         "rank": 1
       },
       {
-        "team": "Garudayaksa",
+        "team": "Bali United",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -37,7 +37,7 @@
         "rank": 2
       },
       {
-        "team": "Bali United",
+        "team": "Garudayaksa",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -52,7 +52,7 @@
         "rank": 3
       },
       {
-        "team": "Dewa United",
+        "team": "Persik Kediri",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -67,7 +67,7 @@
         "rank": 4
       },
       {
-        "team": "Persik Kediri",
+        "team": "PSS Sleman",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -82,7 +82,7 @@
         "rank": 5
       },
       {
-        "team": "PSS Sleman",
+        "team": "Dewa United",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -97,7 +97,7 @@
         "rank": 6
       },
       {
-        "team": "FC Bhayangkara",
+        "team": "Persita",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -127,7 +127,7 @@
         "rank": 8
       },
       {
-        "team": "Persita",
+        "team": "FC Bhayangkara",
         "played": 1,
         "win": 1,
         "draw": 0,
@@ -172,7 +172,7 @@
         "rank": 11
       },
       {
-        "team": "Isenmulang Kalteng",
+        "team": "Persijap Jepara",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -187,7 +187,7 @@
         "rank": 12
       },
       {
-        "team": "Java United",
+        "team": "Isenmulang Kalteng",
         "played": 1,
         "win": 0,
         "draw": 0,
@@ -202,7 +202,7 @@
         "rank": 13
       },
       {
-        "team": "Persijap Jepara",
+        "team": "Java United",
         "played": 1,
         "win": 0,
         "draw": 0,
